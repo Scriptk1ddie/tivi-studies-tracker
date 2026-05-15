@@ -4,32 +4,36 @@ A simple study progress tracker for Metropolia TiVi NonStop online studies.
 
 Built to track completed and submitted courses, monitor ECTS progress, and help plan the path towards the 120 ECTS open pathway target.
 
+## Live Demo
+
+[Open Demo](https://scriptk1ddie.github.io/tivi-studies-tracker/)
+
 ## Features
 
-* Track completed courses
-* Track submitted courses separately
-* Automatic ECTS calculation
-* Progress tracking towards 120 ECTS
-* Course codes and study source tracking
-* Simple and clean UI
-* Built with React + Vite
+- Track completed courses
+- Track submitted courses separately
+- Automatic ECTS calculation
+- Progress tracking towards 120 ECTS
+- Course codes and study source tracking
+- Simple and clean UI
+- Built with React + Vite
 
 ## Planned Features
 
-* Local storage support
-* Progress analytics
-* Study pace calculator
-* Course filtering
-* Search functionality
-* JSON export/import
-* Metropolia course data integration
+- Local storage support
+- Progress analytics
+- Study pace calculator
+- Course filtering
+- Search functionality
+- JSON export/import
+- Metropolia course data integration
 
 ## Tech Stack
 
-* React
-* Vite
-* JavaScript
-* CSS
+- React
+- Vite
+- JavaScript
+- CSS
 
 ## Purpose
 

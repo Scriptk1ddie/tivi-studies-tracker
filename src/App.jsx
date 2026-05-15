@@ -196,7 +196,7 @@ export default function App() {
   return (
     <div className="page">
       <div className="container">
-        <h1>Opinnot ja rakenne</h1>
+        <h1>Study Progress Overview</h1>
 
         <div className="summary">
           <div>Completed credits: {totalCompletedCredits} cr / 120 cr</div>
